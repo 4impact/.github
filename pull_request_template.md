@@ -1,6 +1,6 @@
 <!-- Link, do not attach. Renovate pull requests do not use this template. -->
 
-**Jira:** DAT-
+**Jira:** <!-- the issue key, for example DAT-123 -->
 
 **Change:**
 
